@@ -1,16 +1,11 @@
 # Temporal normalization and quality-gated facial region fusion for camera-based heart rate estimation under dynamic nighttime lighting: a participant-disjoint evaluation
 
-Code accompanying the manuscript of the same title, submitted to **PeerJ Computer Science** (under review).
 
 **Authors**
 
 - Shobana Thippeswamy Sharadha<sup>1,2,*</sup>
 - M. Dakshayini<sup>2,3</sup>
 
-<sup>1</sup> Department of Information Science and Engineering, B.M.S. College of Engineering, Bull Temple Road, P.O. Box 1908, Bengaluru 560019, Karnataka, India
-<sup>2</sup> Visvesvaraya Technological University, Jnana Sangama, Belagavi 590018, Karnataka, India
-<sup>3</sup> Department of Machine Learning (AI and ML), B.M.S. College of Engineering, Bull Temple Road, P.O. Box 1908, Bengaluru 560019, Karnataka, India
-<sup>*</sup> Corresponding author
 
 The method in the code is called **QG-RVF** (Quality-Gated Regional–Video Fusion).
 
@@ -201,17 +196,7 @@ For each 10-second window, the pipeline runs these steps:
 
 ---
 
-## 7. Citations
 
-If you use this code, please cite:
-
-```bibtex
-@article{sharadha_qgrvf,
-  author  = {Sharadha, Shobana Thippeswamy and Dakshayini, M.},
-  title   = {Temporal normalization and quality-gated facial region fusion for camera-based heart rate estimation under dynamic nighttime lighting: a participant-disjoint evaluation},
-  journal = {PeerJ Computer Science},
-  note    = {Under review}
-}
 ```
 
 Please also cite the dataset and methods this work builds on:
